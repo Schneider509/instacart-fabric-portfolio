@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Lakehouse",
+    "displayName": "lh_instacart"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "94378d4b-4ba2-aa9b-4078-9ca11ecc390f"
+  }
+}
